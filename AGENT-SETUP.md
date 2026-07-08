@@ -9,7 +9,7 @@
 | `.github/copilot-instructions.md` | im Projekt | Wird von GitHub Copilot bei **jedem** Prompt automatisch geladen. Enthält Leitprinzipien + Kernregeln direkt und verweist auf die vollständige Betriebsanleitung; darunter Platz für Projekt-Notizen |
 | `.github/fable-skills/FABLE-AGENT.md` | im Projekt | Vollständige Betriebsanleitung: regelt Skill-Protokoll, Arbeitsmodus, Routing, Formate |
 | `.github/fable-skills/` (INDEX.md + `00-modelle/` … `60-agentic-ai/`) | im Projekt | Wissensbasis; wird **lazy** geladen (nie komplett in den Kontext) |
-| `.github/agents/*.agent.md` | im Projekt | 8 echte VS-Code-Custom-Agents (Paula, Willi, Klara, Erwin, Ingrid, Bruno, Greta, Max) — Quelle der Wahrheit ist dieses Repo |
+| `.github/agents/*.agent.md` | im Projekt | 8 echte VS-Code-Custom-Agents (Paula, Marvin, Klara, Erwin, Ingrid, Bruno, Greta, Max) — Quelle der Wahrheit ist dieses Repo |
 | `install-fable.ps1` | nur im Repo | Komfort-Installer für Projekte mit bestehendem `.github`-Ordner bzw. für Updates |
 
 Der Orchestrator (Viktor) ist bewusst **kein** Custom Agent: Die Haupt-Instanz (der Standard-Copilot-Chat, in dem `copilot-instructions.md` automatisch geladen ist) übernimmt seine Rolle (Stufe 3 in `FABLE-AGENT.md`), weil nur sie mehrere Custom Agents aufrufen, parallelisieren und Ergebnisse zusammenführen kann.

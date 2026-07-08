@@ -1,6 +1,6 @@
 # Fable Skills — Strukturierte Senior-Wissensübergabe
 
-**Version:** 1.7 · **Stand:** 2026-07-08 · **Sprache:** Deutsch · **Pflege:** Bei jeder inhaltlichen Änderung Version und Datum in der betroffenen Datei anheben. · **Änderung 1.1:** Neue Schicht `60-agentic-ai/` (Orchestrator, Modell-Routing, Kontext-Budget, 8 Agenten-Rollen mit IBM-i-Fokus). · **Änderung 1.2:** Agent-Harness für Claude Code: Betriebsanleitung, `.claude/agents/` (8 Subagenten), `AGENT-SETUP.md` (Nutzung in anderen Projekten). · **Änderung 1.3:** Agent-Setup pfadunabhängig und projektlokal: `install-fable.ps1` kopiert Skills + Subagenten + Betriebsanleitung ins Zielprojekt; FABLE_SKILLS_ROOT wird relativ aufgelöst. · **Änderung 1.4:** Layout 2.0 — alles liegt unter `.claude/` (`.claude/fable-skills/` mit Skills, INDEX und Betriebsanleitung `FABLE-AGENT.md`); ein neues Projekt braucht nur noch `.claude\` + `CLAUDE.md` kopieren. · **Änderung 1.5:** Portierung auf GitHub Copilot — `.copilot/` statt `.claude/`, `COPILOT.md` statt `CLAUDE.md`, Agent-Dateien angepasst. · **Änderung 1.6:** Natives Copilot-Layout — alles liegt unter `.github/`; `copilot-instructions.md` wird von Copilot automatisch geladen (kein Lader/Import mehr nötig), die 8 Rollen sind echte Custom Agents (`*.agent.md`) mit rollenspezifischen Tool-Grenzen. · **Änderung 1.7:** Neue Schicht `70-sprachreferenz/` — reine RPG-Syntax-Referenzen (Free-/Fixed-Format) gegen dünne, oft vermischte Trainingsdaten zu RPG/IBM i; Willi verweist beim Codieren zusätzlich darauf.
+**Version:** 1.7 · **Stand:** 2026-07-08 · **Sprache:** Deutsch · **Pflege:** Bei jeder inhaltlichen Änderung Version und Datum in der betroffenen Datei anheben. · **Änderung 1.1:** Neue Schicht `60-agentic-ai/` (Orchestrator, Modell-Routing, Kontext-Budget, 8 Agenten-Rollen mit IBM-i-Fokus). · **Änderung 1.2:** Agent-Harness für Claude Code: Betriebsanleitung, `.claude/agents/` (8 Subagenten), `AGENT-SETUP.md` (Nutzung in anderen Projekten). · **Änderung 1.3:** Agent-Setup pfadunabhängig und projektlokal: `install-fable.ps1` kopiert Skills + Subagenten + Betriebsanleitung ins Zielprojekt; FABLE_SKILLS_ROOT wird relativ aufgelöst. · **Änderung 1.4:** Layout 2.0 — alles liegt unter `.claude/` (`.claude/fable-skills/` mit Skills, INDEX und Betriebsanleitung `FABLE-AGENT.md`); ein neues Projekt braucht nur noch `.claude\` + `CLAUDE.md` kopieren. · **Änderung 1.5:** Portierung auf GitHub Copilot — `.copilot/` statt `.claude/`, `COPILOT.md` statt `CLAUDE.md`, Agent-Dateien angepasst. · **Änderung 1.6:** Natives Copilot-Layout — alles liegt unter `.github/`; `copilot-instructions.md` wird von Copilot automatisch geladen (kein Lader/Import mehr nötig), die 8 Rollen sind echte Custom Agents (`*.agent.md`) mit rollenspezifischen Tool-Grenzen. · **Änderung 1.7:** Neue Schicht `70-sprachreferenz/` — reine RPG-Syntax-Referenzen (Free-/Fixed-Format) gegen dünne, oft vermischte Trainingsdaten zu RPG/IBM i; Marvin verweist beim Codieren zusätzlich darauf.
 
 ## Was dieses Repository ist
 
@@ -61,7 +61,7 @@ Die Schicht `60-agentic-ai/` definiert ein Multi-Agent-System auf Basis der übr
 - **Orchestrator (Viktor)** zerlegt Aufträge in Arbeitspakete, besetzt sie mit Agenten-Rollen und führt Ergebnisse geprüft zusammen — er arbeitet nie selbst am Code.
 - **Modell-Routing** wählt je Paket die kleinste zuverlässige Modellklasse (Haiku/Sonnet/Opus); die Wahl bindet den Agenten verbindlich an die Arbeitsregeln aus `00-modelle/`. Risiko erzwingt Upgrade plus Review.
 - **Kontext-Budget** hält die Zusammenarbeit tokeneffizient: Standard-Briefing (Ziel, minimaler Kontext, Nicht-Ziele, Rückgabeformat, Modellklasse) und Standard-Rückgabe (Ergebnis, Annahmen, Verifikation, Nebenbefunde).
-- **Acht Agenten-Rollen mit eigener Persönlichkeit** zur klaren Differenzierung: Paula (Prompt-Engineer), Willi (RPG-Coder), Klara (CL-Spezialistin), Erwin (DB2-Analyst), Ingrid (Analyzer), Bruno (Dokumentar), Greta (Reviewerin), Max (Modernisierer).
+- **Acht Agenten-Rollen mit eigener Persönlichkeit** zur klaren Differenzierung: Paula (Prompt-Engineer), Marvin (RPG-Coder, deprimiert), Klara (CL-Spezialistin), Erwin (DB2-Analyst), Ingrid (Analyzer), Bruno (Dokumentar), Greta (Reviewerin), Max (Modernisierer).
 
 **Domänenfokus:** IBM i / AS400 — RPG (RPG III/RPG/400 bis Free-Format), CL/CLLE, DB2 for i (SQL und DDS), Systemkommandos. Andere Sprachen sind möglich, wenn der Auftrag sie explizit nennt; dann gelten die `10-engineering/`-Skills.
 
@@ -69,7 +69,7 @@ Die Schicht `60-agentic-ai/` definiert ein Multi-Agent-System auf Basis der übr
 
 ## Sprachreferenz-Schicht (70-sprachreferenz)
 
-Reine Syntax-Fakten statt Verhaltensregeln — für Domänen mit dünnen oder widersprüchlichen Trainingsdaten (aktuell RPG/IBM i). Kein Stil, keine Entscheidungslogik: nur, was syntaktisch korrekt ist, damit ein Modell nicht aus Analogie zu C#/COBOL/Java rät. `skill-rpg-syntax-free-format.md` deckt **FREE/ILE RPG/SQLRPGLE ab, `skill-rpg-syntax-fixed-format.md` das spaltengebundene RPG III/RPG400. Willi (`skill-agent-rpg-coder.md`) lädt bei jeder Code-Erstellung/-Änderung die passende Datei zusätzlich zu seiner Rollen-Datei. Weitere Sprachreferenzen (z. B. CL, DB2-SQL) können bei Bedarf nach demselben Muster ergänzt werden.
+Reine Syntax-Fakten statt Verhaltensregeln — für Domänen mit dünnen oder widersprüchlichen Trainingsdaten (aktuell RPG/IBM i). Kein Stil, keine Entscheidungslogik: nur, was syntaktisch korrekt ist, damit ein Modell nicht aus Analogie zu C#/COBOL/Java rät. `skill-rpg-syntax-free-format.md` deckt **FREE/ILE RPG/SQLRPGLE ab, `skill-rpg-syntax-fixed-format.md` das spaltengebundene RPG III/RPG400. Marvin (`skill-agent-rpg-coder.md`) lädt bei jeder Code-Erstellung/-Änderung die passende Datei zusätzlich zu seiner Rollen-Datei. Weitere Sprachreferenzen (z. B. CL, DB2-SQL) können bei Bedarf nach demselben Muster ergänzt werden.
 
 ## Ordnerstruktur
 
@@ -80,7 +80,7 @@ Fable Skills/                        (Struktur = 1:1 die eines Zielprojekts)
 ├── install-fable.ps1                ← Komfort-Installer für Merge-Fälle und Updates (nur im Repo)
 └── .github/
     ├── copilot-instructions.md      ← wird von GitHub Copilot automatisch bei jedem Prompt geladen
-    ├── agents/                      ← 8 Custom Agents (*.agent.md): Paula, Willi, Klara, Erwin, Ingrid, Bruno, Greta, Max
+    ├── agents/                      ← 8 Custom Agents (*.agent.md): Paula, Marvin, Klara, Erwin, Ingrid, Bruno, Greta, Max
     └── fable-skills/                ← FABLE_SKILLS_ROOT: Betriebsanleitung + Wissensbasis
         ├── FABLE-AGENT.md           ← Betriebsanleitung des Agent-Harness
         ├── INDEX.md                 ← Einstiegspunkt: ein Einzeiler pro Skill

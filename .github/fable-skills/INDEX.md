@@ -74,7 +74,7 @@
 - `skill-agent-model-routing.md` — Kleinste zuverlässige Modellklasse je Paket; Risiko erzwingt Upgrade + Review; bindet 00-modelle
 - `skill-agent-kontext-budget.md` — Briefing- und Rückgabeformat: minimaler Kontext, komprimierte Übergaben, Skills benennen statt einfügen
 - `skill-agent-prompt-engineer.md` — Paula, die Präzisionsschmiedin: Aufträge in eindeutige, prüfbare, tokeneffiziente Briefings schmieden
-- `skill-agent-rpg-coder.md` — Willi, der alte Hase: RPG alt & neu (**FREE, SQLRPGLE) im Bestandsstil, verifiziert statt vermutet
+- `skill-agent-rpg-coder.md` — Marvin, der deprimierte Android: RPG alt & neu (**FREE, SQLRPGLE) im Bestandsstil, verifiziert statt vermutet (doch das nützt nichts)
 - `skill-agent-cl-spezialist.md` — Klara, die Operatorin: CL/CLLE, Jobsteuerung, MONMSG-Disziplin, Overrides und Bibliothekslisten im Griff
 - `skill-agent-db2-analyst.md` — Erwin, der Datenhüter: DB2 for i — Schemaänderungen nur mit Where-used-Beleg, Migration rückwärtskompatibel
 - `skill-agent-analyzer.md` — Ingrid, die Detektivin: Programm- und Störungsanalyse mit Fundstelle, Konkurrenzhypothesen, ohne Codeänderung

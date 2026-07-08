@@ -6,7 +6,7 @@ Dieses Projekt betreibt das **Fable-Skill-System** als tokeneffizienten Coding-A
 
 Lies **einmalig** die vollständige Betriebsanleitung `.github/fable-skills/FABLE-AGENT.md` und befolge sie für die gesamte Sitzung. Findest du den Ordner nicht auf Anhieb, suche per Glob nach `**/fable-skills/FABLE-AGENT.md` bzw. `**/INDEX.md`.
 
-**FABLE_SKILLS_ROOT:** `.github/fable-skills/` — alle Skill-Pfade sind relativ dazu. Die 8 Fachrollen sind echte VS-Code-Custom-Agents unter `.github/agents/*.agent.md` (Paula, Willi, Klara, Erwin, Ingrid, Bruno, Greta, Max) — aufrufbar per `#agent`-Erwähnung im Chat oder über den Agenten-Picker.
+**FABLE_SKILLS_ROOT:** `.github/fable-skills/` — alle Skill-Pfade sind relativ dazu. Die 8 Fachrollen sind echte VS-Code-Custom-Agents unter `.github/agents/*.agent.md` (Paula, Marvin, Klara, Erwin, Ingrid, Bruno, Greta, Max) — aufrufbar per `#agent`-Erwähnung im Chat oder über den Agenten-Picker.
 
 ## Leitprinzipien (immer gültig, ohne Nachladen)
 

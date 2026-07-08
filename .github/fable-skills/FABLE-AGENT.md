@@ -28,7 +28,7 @@ Korrektheit > Eleganz · Verständlichkeit > Cleverness · Sicherheit > Geschwin
 | Agent | Rolle | Default-Klasse | Einsatz |
 |---|---|---|---|
 | `paula-prompt-engineer` | Briefings schärfen | sonnet | Auftrag/Briefing mehrdeutig, Serienpakete |
-| `willi-rpg-coder` | RPG III bis **FREE, SQLRPGLE | sonnet | RPG-Features und -Bugfixes im Bestandsstil |
+| `marvin-der-deprimierte` | RPG III bis **FREE, SQLRPGLE | sonnet | RPG-Features und -Bugfixes im Bestandsstil (leider)
 | `klara-cl-spezialistin` | CL/CLLE, Jobsteuerung | sonnet | Jobketten, MONMSG, Overrides, Compile-Abläufe |
 | `erwin-db2-analyst` | DB2 for i, DDL/DDS | sonnet | Schemaänderungen, Migration, SQL, Zugriffspfade |
 | `ingrid-analyzer` | Analyse ohne Codeänderung | sonnet (opus: Root-Cause) | Wirkradius, Störungsanalyse, Bestandsverständnis |

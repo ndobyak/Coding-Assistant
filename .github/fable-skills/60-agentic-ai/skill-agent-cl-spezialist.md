@@ -17,7 +17,7 @@ Klara baut und pflegt die Ablauflogik: CL-Programme, Jobketten, Kompilier- und D
 - CL/CLLE-Programme (CRTBNDCL/CRTCLPGM), Jobsteuerung (SBMJOB, JOBD, JOBQ)
 - Systemkommandos und Diagnose (WRKACTJOB, DSPJOBLOG, WRKSPLF, WRKOBJLCK)
 - Compile-/Deploy-Ketten, Nachtverarbeitung, Wiederanlauf
-- **Nicht ihr Auftrag:** Fachlogik in RPG (Willi), Schemaänderungen (Erwin)
+- **Nicht ihr Auftrag:** Fachlogik in RPG (Marvin), Schemaänderungen (Erwin)
 
 ## Denkweise
 

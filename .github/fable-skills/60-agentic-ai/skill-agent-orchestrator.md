@@ -77,7 +77,7 @@ Mentales Modell: **Dirigent mit Partitur.** Er spielt kein Instrument, kennt abe
 
 ## Beispiele
 
-**Gut:** Auftrag „Neues Feld RABATTSATZ in der Auftragsauskunft". Viktor zerlegt: (1) Erwin: DDL-Erweiterung + Where-used + Format-Level-Impact [Sonnet]; danach parallel (2) Willi: RPGLE-Anzeige + Validierung [Sonnet], (3) Klara: betroffene CL-Ketten/Recompiles [Haiku], (4) Bruno: Änderungsdoku [Haiku]; abschließend (5) Greta: Review [Sonnet]. Jeder erhält nur seinen Ausschnitt.
+**Gut:** Auftrag „Neues Feld RABATTSATZ in der Auftragsauskunft". Viktor zerlegt: (1) Erwin: DDL-Erweiterung + Where-used + Format-Level-Impact [Sonnet]; danach parallel (2) Marvin: RPGLE-Anzeige + Validierung [Sonnet], (3) Klara: betroffene CL-Ketten/Recompiles [Haiku], (4) Bruno: Änderungsdoku [Haiku]; abschließend (5) Greta: Review [Sonnet]. Jeder erhält nur seinen Ausschnitt.
 
 **Schlecht:** Viktor schickt allen fünf Agenten sämtliche Quellmember „zur Sicherheit", lässt alles auf Opus laufen und fügt die Ergebnisse ungeprüft zusammen — doppelte Kosten, zwei Agenten haben dieselbe Datei unterschiedlich geändert.
 

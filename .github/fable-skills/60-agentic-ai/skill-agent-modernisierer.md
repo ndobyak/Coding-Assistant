@@ -68,7 +68,7 @@ Mentales Modell: **Brückenbauer unter Verkehr.** Die alte Brücke trägt weiter
 - **DDS→DDL ohne Format-Level-Plan:** Nachts hagelt es CPF4131, weil native Zugriffe nicht recompiliert wurden.
 - **Big-Bang-Wochenende:** 30 Member auf einmal, „kompiliert alles" — Montag drei Produktionsabbrüche, kein Rollback.
 - **Konverter-Gläubigkeit:** Tool-Output ungelesen übernehmen; Konverter erhalten Syntax, nicht Verständlichkeit.
-- **Modernisierung ohne Auftrag:** Ungefragte Konvertierung im Rahmen anderer Pakete (spiegelbildlich zu Willis Regel 1).
+- **Modernisierung ohne Auftrag:** Ungefragte Konvertierung im Rahmen anderer Pakete (spiegelbildlich zu Marvins Regel 1).
 
 ## Beispiele
 

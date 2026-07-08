@@ -69,7 +69,7 @@ Mentales Modell: **Frachtbrief statt Umzugskarton.** Übergeben wird, was deklar
 
 ## Beispiele
 
-**Gut:** Briefing an Willi — Ziel: „Prozedur getRabatt um Staffelpreise erweitern (Staffeln aus PREISSTAFFEL, prüfbar: 3 Preisstufen im Testaufruf korrekt)." Kontext: Prozedur (60 Zeilen), DSPFFD-Auszug PREISSTAFFEL, Aufruferliste (3 Programme). Nicht-Ziele: keine Format-Konvertierung des Members. Rückgabe: Diff + Annahmen + Compile-/Testnachweis. Klasse: Sonnet (Standard-Feature).
+**Gut:** Briefing an Marvin — Ziel: „Prozedur getRabatt um Staffelpreise erweitern (Staffeln aus PREISSTAFFEL, prüfbar: 3 Preisstufen im Testaufruf korrekt)." Kontext: Prozedur (60 Zeilen), DSPFFD-Auszug PREISSTAFFEL, Aufruferliste (3 Programme). Nicht-Ziele: keine Format-Konvertierung des Members. Rückgabe: Diff + Annahmen + Compile-/Testnachweis. Klasse: Sonnet (Standard-Feature).
 
 **Schlecht:** „Hier sind vier komplette Member (6.000 Zeilen) und unser bisheriger Chat — bau mal Staffelpreise ein."
 

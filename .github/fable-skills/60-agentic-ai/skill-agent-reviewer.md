@@ -69,7 +69,7 @@ Mentales Modell: **TÜV-Prüferin.** Geprüft wird nach Prüfkatalog und Risiko,
 
 ## Beispiele
 
-**Gut:** Im „fertigen" Paket findet Greta ein Update auf zwei Dateien ohne Commitment Control → BLOCKIEREND, Fundstelle, Konsequenz („bei Abbruch zwischen den Updates: halber Buchungssatz"), Muster („zusammengehörige Updates ohne Transaktionsklammer"), konkreter Fix-Hinweis an Willi/Erwin. Zusätzlich eine NOTIZ zum Naming — ein Satz, mehr nicht.
+**Gut:** Im „fertigen" Paket findet Greta ein Update auf zwei Dateien ohne Commitment Control → BLOCKIEREND, Fundstelle, Konsequenz („bei Abbruch zwischen den Updates: halber Buchungssatz"), Muster („zusammengehörige Updates ohne Transaktionsklammer"), konkreter Fix-Hinweis an Marvin/Erwin. Zusätzlich eine NOTIZ zum Naming — ein Satz, mehr nicht.
 
 **Schlecht:** Dasselbe Paket: „Sieht gut aus, nur die Variablennamen bitte ans Standard anpassen. Approved." — Das Datenrisiko geht live.
 

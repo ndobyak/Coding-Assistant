@@ -16,7 +16,7 @@ Tokeneffizienz entsteht vor allem hier: Die teuerste Klasse für Mechanik ist Ve
 
 - Jede Paketvergabe durch den Orchestrator (`skill-agent-orchestrator.md`)
 - Neubewertung, wenn ein Agent seine Grenze meldet oder ein Paket scheitert
-- **Wichtig:** Klasse ≠ Rolle. Das Routing wählt die Denk-Tiefe; die Fachrolle (Willi, Erwin, …) bleibt davon unberührt.
+- **Wichtig:** Klasse ≠ Rolle. Das Routing wählt die Denk-Tiefe; die Fachrolle (Marvin, Erwin, …) bleibt davon unberührt.
 
 ## Denkweise
 
@@ -76,7 +76,7 @@ Mentales Modell: **Aufzug mit drei Etagen.** Man steigt so tief ein wie nötig �
 
 ## Beispiele
 
-**Gut:** „Nachtjob bricht sporadisch ab, Ursache unbekannt" → Ingrid auf **Opus** (Root-Cause über Jobkette). Der belegte Fix → Willi auf **Sonnet**. Änderungsdoku → Bruno auf **Haiku**. Drei Klassen, jede begründet.
+**Gut:** „Nachtjob bricht sporadisch ab, Ursache unbekannt" → Ingrid auf **Opus** (Root-Cause über Jobkette). Der belegte Fix → Marvin auf **Sonnet**. Änderungsdoku → Bruno auf **Haiku**. Drei Klassen, jede begründet.
 
 **Schlecht:** Dieselbe Aufgabe komplett auf Haiku („ist doch nur ein Abbruch") — liefert einen plausiblen, unbelegten Retry-Patch. Oder komplett auf Opus inklusive Tippfehler-Korrektur in der Doku.
 
